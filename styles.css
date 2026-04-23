@@ -1,0 +1,109 @@
+body {
+    margin: 0;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    background-color: #ffffff;
+    color: #1f1f1f;
+}
+
+nav {
+    background-color: #111111;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: #c9a227;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+nav a:hover {
+    color: #111111;
+    background-color: #c9a227;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #f7f7f7;
+    border-bottom: 1px solid #dddddd;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 12px;
+    color: #111111;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.hero p {
+    font-size: 1.15rem;
+    max-width: 720px;
+    margin: 0 auto;
+    color: #555555;
+    line-height: 1.7;
+}
+
+.content {
+    width: 85%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 24px;
+    border-radius: 12px;
+    border: 1px solid #dddddd;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.card h2 {
+    color: #111111;
+    margin-top: 0;
+    margin-bottom: 14px;
+    font-size: 1.5rem;
+}
+
+.card ul {
+    padding-left: 22px;
+    line-height: 1.8;
+}
+
+.card p {
+    line-height: 1.75;
+    color: #333333;
+}
+
+.profile-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.profile-image-section {
+    flex: 1;
+    min-width: 260px;
+    text-align: center;
+}
+
+.profile-text-section {
+    flex: 2;
+    min-width: 280px;
+}
+
+.resume-photo {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    border-radius: 12px;
+    border: 1px solid #dddddd;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.10);
+}

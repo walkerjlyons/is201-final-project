@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeBron James Scratch Page</title>
+    <link rel="stylesheet" href="scratch.css">
+</head>
+<body>
+
+    <div class="top-section" id="top">
+        <h1>LeBron James: Greatness Through Discipline</h1>
+        <p>
+            This page was built from scratch using HTML and CSS. It highlights LeBron James,
+            his career, and why he is one of the greatest basketball players of all time.
+        </p>
+        <p>
+            <a href="index.html">Back to Main Pages</a> |
+            <a href="app.html">Go to My Web App</a>
+        </p>
+    </div>
+
+    <div class="nav-box">
+        <h2>On-Page Navigation</h2>
+        <p><a href="#highlights">Jump to Career Highlights</a></p>
+        <p><a href="#gallery">Jump to Photo Gallery</a></p>
+        <p><a href="#video">Jump to Highlight Video</a></p>
+        <p><a href="#tableau">Jump to Tableau Graph</a></p>
+    </div>
+
+    <div class="content-box" id="highlights">
+        <h2>Career Highlights</h2>
+        <ol>
+            <li>
+                Reasons LeBron stands out
+                <ul>
+                    <li>Elite longevity</li>
+                    <li>Championship success</li>
+                    <li>Basketball IQ</li>
+                    <li>Leadership and versatility</li>
+                </ul>
+            </li>
+            <li>Four-time NBA champion</li>
+            <li>Multiple-time MVP</li>
+            <li>All-time scoring leader</li>
+        </ol>
+
+        <p>
+            LeBron James has succeeded in different eras of basketball and stayed dominant for years.
+            His work ethic, physical ability, leadership, and consistency are a big part of why so many
+            people view him as one of the greatest players ever.
+        </p>
+    </div>
+
+    <div class="gallery-box" id="gallery">
+        <h2>Photo Gallery</h2>
+
+        <div class="image-row">
+            <div class="image-card">
+                <img src="./lebron-1.jpeg" alt="LeBron James photo 1" class="gallery-image">
+            </div>
+
+            <div class="image-card">
+                <img src="./lebron-2.jpeg" alt="LeBron James photo 2" class="gallery-image">
+            </div>
+        </div>
+    </div>
+
+    <div class="video-box" id="video">
+        <h2>LeBron Highlight Video</h2>
+
+        <div class="video-wrapper">
+            <iframe
+                src="https://www.youtube.com/embed/3-kolNcY53s"
+                title="LeBron James Highlights"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <p>
+            If this still does not play, the specific YouTube video may not allow embedding.
+            In that case, open the video on YouTube, click Share, click Embed, and replace the iframe source with that new embed link.
+        </p>
+    </div>
+
+    <div class="tableau-box" id="tableau">
+        <h2>Interactive Tableau Graph</h2>
+        <p>This interactive Tableau visualization is included to satisfy the live graph requirement.</p>
+
+        <div class='tableauPlaceholder' id='viz168'>
+            <noscript>
+                <a href='#'>
+                    <img alt='Tableau Visualization'
+                    src='https://public.tableau.com/static/images/Re/RegionalSampleWorkbook/Stocks/1_rss.png'
+                    style='border: none'>
+                </a>
+            </noscript>
+            <object class='tableauViz' style='display:none;'>
+                <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F'>
+                <param name='embed_code_version' value='3'>
+                <param name='site_root' value=''>
+                <param name='name' value='RegionalSampleWorkbook/Stocks'>
+                <param name='tabs' value='no'>
+                <param name='toolbar' value='yes'>
+            </object>
+        </div>
+
+        <script type='text/javascript'>
+            var divElement = document.getElementById('viz168');
+            var vizElement = divElement.getElementsByTagName('object')[0];
+            vizElement.style.width = '100%';
+            vizElement.style.height = '600px';
+            var scriptElement = document.createElement('script');
+            scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+            vizElement.parentNode.insertBefore(scriptElement, vizElement);
+        </script>
+    </div>
+
+    <div class="bottom-section">
+        <p><a href="#top">Back to Top</a></p>
+    </div>
+
+</body>
+</html>

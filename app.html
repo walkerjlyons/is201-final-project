@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeBron Trivia App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #552583, #fdb927);
+            margin: 0;
+            padding: 0;
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 60px auto;
+            background-color: rgba(0, 0, 0, 0.75);
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+        }
+
+        .question {
+            font-size: 1.4rem;
+            margin: 25px 0;
+        }
+
+        button {
+            display: block;
+            width: 100%;
+            margin: 10px 0;
+            padding: 14px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        #score {
+            margin-top: 20px;
+            font-size: 1.1rem;
+        }
+
+        a {
+            color: #fdb927;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .nav-link {
+            margin-top: 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>LeBron James Trivia Game</h1>
+        <p>Test your knowledge of one of the greatest basketball players ever.</p>
+
+        <div class="question" id="question">Question goes here</div>
+
+        <button onclick="checkAnswer(0)" id="answer0">Answer 1</button>
+        <button onclick="checkAnswer(1)" id="answer1">Answer 2</button>
+        <button onclick="checkAnswer(2)" id="answer2">Answer 3</button>
+        <button onclick="checkAnswer(3)" id="answer3">Answer 4</button>
+
+        <div id="result"></div>
+        <div id="score"></div>
+
+        <div class="nav-link">
+            <a href="scratch.html">Back to Lebron James Page</a>
+        </div>
+    </div>
+
+    <script>
+        const questions = [
+            {
+                question: "What year was LeBron James drafted into the NBA?",
+                answers: ["2001", "2003", "2005", "2007"],
+                correct: 1
+            },
+            {
+                question: "Which NBA team drafted LeBron James?",
+                answers: ["Miami Heat", "Los Angeles Lakers", "Cleveland Cavaliers", "Chicago Bulls"],
+                correct: 2
+            },
+            {
+                question: "What number did LeBron famously wear for the Miami Heat?",
+                answers: ["6", "23", "32", "11"],
+                correct: 0
+            },
+            {
+                question: "What high school did LeBron attend?",
+                answers: ["Oak Hill Academy", "Sierra Canyon", "St. Vincent-St. Mary", "Mater Dei"],
+                correct: 2
+            }
+        ];
+
+        let currentQuestion = 0;
+        let score = 0;
+
+        function loadQuestion() {
+            document.getElementById("question").textContent = questions[currentQuestion].question;
+            document.getElementById("answer0").textContent = questions[currentQuestion].answers[0];
+            document.getElementById("answer1").textContent = questions[currentQuestion].answers[1];
+            document.getElementById("answer2").textContent = questions[currentQuestion].answers[2];
+            document.getElementById("answer3").textContent = questions[currentQuestion].answers[3];
+            document.getElementById("result").textContent = "";
+            document.getElementById("score").textContent = "Score: " + score + " / " + questions.length;
+        }
+
+        function checkAnswer(selected) {
+            if (selected === questions[currentQuestion].correct) {
+                score++;
+                document.getElementById("result").textContent = "Correct!";
+            } else {
+                document.getElementById("result").textContent = "Wrong!";
+            }
+
+            currentQuestion++;
+
+            if (currentQuestion < questions.length) {
+                setTimeout(loadQuestion, 1000);
+            } else {
+                setTimeout(showFinalScore, 1000);
+            }
+        }
+
+        function showFinalScore() {
+            document.querySelector(".container").innerHTML = `
+                <h1>Game Over</h1>
+                <p>Your final score is ${score} out of ${questions.length}.</p>
+                <p>${score === questions.length ? "Perfect score. LeBron would approve." : "Nice job. Run it back and go for a perfect score."}</p>
+                <div class="nav-link">
+                    <a href="app.html">Play Again</a><br><br>
+                    <a href="scratch.html">Back to Scratch Page</a>
+                </div>
+            `;
+        }
+
+        loadQuestion();
+    </script>
+
+</body>
+</html>
